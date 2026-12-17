@@ -1,0 +1,100 @@
+Question: If on the average rain falls on twelve days in every thirty, find the probability that:
+
+(i) The first three days of a given week will be fine and the remaining four wet.
+
+(ii) Rain will fall on just three days of a given week.
+
+Step 1: Given
+
+Total days:
+\[
+n=7
+\]
+
+Probability of rain:
+\[
+p=\frac{12}{30}=0.4
+\]
+
+Probability of no rain (fine):
+\[
+q=1-0.4=0.6
+\]
+
+Part (i): First three days fine and remaining four wet
+Step 2: Understand
+- First 3 days = Fine
+- Remaining 4 days = Rain
+Step 3: Formula
+\[
+P=(q)^3(p)^4
+\]
+
+Step 4: Values put karo
+\[
+P=(0.6)^3(0.4)^4
+\]
+
+\[
+=0.216\times0.0256
+\]
+
+\[
+=0.0055296
+\]
+
+Final Answer (i)
+\[
+\boxed{0.0055296}
+\]
+
+Part (ii): Rain will fall on just three days
+Step 1: Given
+\[
+n=7,\quad r=3
+\]
+
+\[
+p=0.4,\quad q=0.6
+\]
+
+Step 2: Formula
+\[
+P(X=r)=\binom nr p^r q^{n-r}
+\]
+
+Step 3: Values put karo
+\[
+P(X=3)=\binom73(0.4)^3(0.6)^4
+\]
+
+Step 4: Combination
+\[
+\binom73=\frac{7!}{3!4!}
+\]
+
+\[
+=\frac{7\times6\times5}{3\times2\times1}
+\]
+
+\[
+=35
+\]
+
+Step 5: Calculate
+\[
+P=35(0.064)(0.1296)
+\]
+
+\[
+=35(0.0082944)
+\]
+
+\[
+=0.290304
+\]
+
+Final Answer (ii)
+\[
+\boxed{0.290304}
+\]
